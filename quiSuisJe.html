@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qui suis-je</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="header.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'varela': ['Varela Round', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 flex flex-col min-h-screen">
+  <!-- Le contenu prend toute la hauteur dispo -->
+  <main class="flex flex-col flex-grow justify-center items-center w-full p-4">
+    <section class="max-w-3xl w-full space-y-6">
+      <h1 class="text-2xl sm:text-3xl font-semibold text-purple-600">Qui suis-je :</h1>
+
+      <p class="text-base sm:text-lg">
+        Diplômée d’une École Supérieure de Commerce et ancienne professionnelle confirmée à la direction d’équipements culturels et artistiques labélisés par l’État, j’ai décidé d’une reconversion professionnelle en reprenant le chemin de l’école pour devenir <span class="font-bold">Psychopraticienne certifiée</span><span class="text-purple-600">*</span>.
+      </p>
+
+      <p class="text-base sm:text-lg">
+        M’étant toujours intéressée à la psychanalyse, j’ai suivi un cursus pédagogique de plusieurs années au sein de l’ <span class="font-bold">E-faculté de psychologie et de psychanalyse </span>(Paris et Aix-en-Provence) qui compte au sein de son comité scientifique des personnalités telles que Edgar Morin, Edwige Antier, Marcel Rufo et comme enseignants Boris Cyrulnik et Hervé Madet également directeur de l’école.
+      </p>
+
+      <p class="text-base sm:text-lg text-purple-600 italic">
+        * Le psychopraticien ne délivre pas de traitements médicamenteux.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer collé en bas -->
+  <footer class="text-center text-xs border-t-2 p-1 pb-2 self-center w-full bg-white/80 mt-6">
+    <p class="my-2"><a href="mentionLegal.html" class="no-underline text-black">Mentions Légales</a></p>
+    <p class="my-2"><a href="politiqueDeConf.html" class="no-underline text-black">Politique de Confidentialité</a></p>
+    <p class="my-2"><a href="cgu.html" class="no-underline text-black">Conditions Générales d'Utilisation</a></p>
+    <h6>©2025 EG</h6>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les tarifs</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="header.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'varela': ['Varela Round', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 flex flex-col min-h-screen">
+  <!-- Le main occupe tout l’espace dispo -->
+  <main class="flex flex-col flex-grow justify-center items-center w-full p-4">
+    <section class="max-w-3xl w-full space-y-6">
+
+      <h1 class="text-2xl sm:text-3xl font-bold text-purple-600">Les tarifs :</h1>
+
+      <ul class="list-disc list-inside text-base sm:text-lg space-y-2 text-gray-800">
+        <li><span class="font-semibold">1<sup>re</sup> rdv enfant (0-17 ans)</span> : 50 €</li>
+        <li><span class="font-semibold">Suivi enfant (0-17 ans)</span> : 50 €</li>
+        <li><span class="font-semibold">1<sup>re</sup> rdv adulte</span> : 50 €</li>
+        <li><span class="font-semibold">Suivi adulte</span> : 50 €</li>
+        <li><span class="font-semibold">Consultation familiale (3 personnes et plus)</span> : 85 €</li>
+        <li><span class="font-semibold">Consultation de couple</span> : 65 €</li>
+        <li>Le tarif des consultations vidéo est identique à celui des consultations au cabinet.</li>
+      </ul>
+
+      <p class="text-base sm:text-lg text-purple-600">
+        Les séances ne sont pas prises en charge par la CPAM. <br> 
+        N'hésitez pas à vous renseigner auprès de votre mutuelle de santé.
+      </p>
+
+      <p class="text-base sm:text-lg">
+        Moyens de paiement acceptés : espèces, chèques et virements bancaires instantanés. 
+        Cartes bancaires non acceptées.
+      </p>
+
+    </section>
+  </main>
+
+  <!-- Footer toujours en bas -->
+  <footer class="text-center text-xs border-t-2 p-1 pb-2 self-center w-full bg-white/80 mt-6">
+    <p class="my-2"><a href="mentionLegal.html" class="no-underline text-black">Mentions Légales</a></p>
+    <p class="my-2"><a href="politiqueDeConf.html" class="no-underline text-black">Politique de Confidentialité</a></p>
+    <p class="my-2"><a href="cgu.html" class="no-underline text-black">Conditions Générales d'Utilisation</a></p>
+    <h6>©2025 EG</h6>
+  </footer>
+</body>
+</html>
